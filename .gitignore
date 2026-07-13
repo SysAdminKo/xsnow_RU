@@ -1,6 +1,10 @@
 /export/
 /tools/
 
+# Debian packaging (generated at build time)
+debian/
+dist/
+
 # Build artifacts
 *.o
 *.a
@@ -36,6 +40,7 @@ po/POTFILES
 po/stamp-po
 po/*.gmo
 xsnow-*.tar.gz
+xsnow_*.tar.xz
 xsnow-*/
 
 # Editor / OS
