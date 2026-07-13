@@ -16,7 +16,7 @@ src/xsnow
 src/makeman
 src/*.6
 .deps/
-*.Po
+.deps/*.Po
 
 # Autotools / configure output
 Makefile
@@ -39,6 +39,7 @@ po/Makefile
 po/POTFILES
 po/stamp-po
 po/*.gmo
+po/*.po
 xsnow-*.tar.gz
 xsnow_*.tar.xz
 xsnow-*/
