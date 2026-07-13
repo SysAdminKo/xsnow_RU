@@ -1,9 +1,9 @@
 /export/
 /tools/
 
-# Debian packaging (generated at build time)
-debian/
-dist/
+# Debian packaging copy created at build time (keep packaging/debian/)
+/debian/
+/dist/
 
 # Build artifacts
 *.o
