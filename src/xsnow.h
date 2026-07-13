@@ -65,6 +65,7 @@
 #define time_genflakes            0.10   // time between generation of flakes
 #define time_init_snow            0.2    // time between killing flakes (used in emergency only)
 #define time_initbaum             0.30   // time between check for (re)create trees
+#define time_extratree_anim       0.15   // extratree fire animation frame
 #define time_initstars            1.00   // time between check for (re)create stars
 #define time_main_window          0.5    // time between checks for birds window
 #define time_measure              0.2    // time between cpu load measurements
@@ -155,6 +156,7 @@ typedef struct Treeinfo {
    float            scale;
    unsigned int     type BITS(8);  // type (TreeType, -treetype)
    unsigned int     rev  BITS(1);  // reversed
+   cairo_surface_t **anim_surfaces; // PIXINANIMATION frames (extratree only)
 } Treeinfo;
 
 

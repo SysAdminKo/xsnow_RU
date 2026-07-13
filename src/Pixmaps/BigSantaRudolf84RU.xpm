@@ -1,0 +1,126 @@
+/* XPM */
+/* -copyright-
+# xsnow: let it snow on your desktop
+# Copyright (C) 1984,1988,1990,1993-1995,2000-2001 Rick Jansen
+#              2019,2020,2021,2022,2023,2024 Willem Vermin
+# 
+# xsnow_RU: адаптация пасхалки под современные реалии
+# Copyright (C) 2026 SysAdminKo aka DrZBodun
+#
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+# 
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+# 
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+# 
+#-endcopyright-
+*/
+XPM_TYPE *BigSantaRudolf84RU[] = {
+/* width height num_colors chars_per_pixel */
+"  556   33      63           1",
+/* colors */
+"  c None",
+". c #424242",
+"# c #B23030",
+"a c #000000",
+"b c #C3C3C3",
+"c c #B8B8B8",
+"d c #AFAFAF",
+"e c #ADADAD",
+"f c #A6A6A6",
+"g c #A0A0A0",
+"h c #9A9A9A",
+"i c #939393",
+"j c #8D8D8D",
+"k c #888888",
+"l c #828282",
+"m c #7C7C7C",
+"n c #787878",
+"o c #727272",
+"p c #6D6D6D",
+"q c #686868",
+"r c #626262",
+"s c #5C5C5C",
+"t c #565656",
+"u c #535353",
+"v c #4F4F4F",
+"w c #4A4A4A",
+"x c #454545",
+"y c #3D3D3D",
+"z c #383838",
+"A c #BDBDBD",
+"B c #D1D1D1",
+"C c #2C2C2C",
+"D c #CACACA",
+"E c #CDCDCD",
+"F c #D6D6D6",
+"G c #DDDDDD",
+"H c #E4E4E4",
+"I c #EAEAEA",
+"J c #EFEFEF",
+"K c #F4F4F4",
+"L c #F8F8F8",
+"M c #FDFDFD",
+"N c #FFFFFF",
+"O c #FAFAFA",
+"P c #202020",
+"Q c #F1F1F1",
+"R c #272727",
+"S c #EE0000",
+"T c #CFCFCF",
+"U c #6B6B6B",
+"V c #B40000",
+"W c #181818",
+"X c #545454",
+"Y c #010101",
+"Z c #0F0F0F",
+"0 c #090909",
+"1 c #BEA498",
+"2 c #040404",
+"3 c #E7662B",
+"4 c #743000",
+"5 c #FF0000",
+"6 c #007C78",
+"7 c #FF9A22",
+/* pixels */
+"                                                                                                                                                                                                                                                                                                                                                                                          ..     #                                                                                                                                                       #   #              ",
+"                                                                                                                                                                                                                                                                                                                                                                                          .a#    # ###                              .  # . #                                 .#   #  .                             . #   #                               ##  ## ###         ",
+"                                                                                                                                                                                                                                                                                                                                                                                          .a##   ###                                .  ##. ##                                .##  ## .                            .. ## .##                               ##  ###           ",
+"                                                                bcdefghhijklmnopqqrrsttuvwwx.yyzzzvrmifAB                                                                                                                                                                                                                                                                                 ..a### ##                                 ..  ##  ####                            ..a##  ####                           .   ##.a####                             ####             ",
+"                                              bdhlosxC    CxsokhdAbDEBFGHHIJKLMNNNNNNNNNNNNNNNNNNNNNNOHBAfjmrvzP   CxsokhdbE                                                                                                                                                                                                                                                               ...a###   .                               .. .####aaa.                            .aa####                              ..  .####                                  ##             ",
+"                                   beimrxC   CxrniebGQNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNJGbdhlpt.C    PRzy.vtsqpnlkjhgfdcbDB                                                                                                                                                                      SSSS                                                       ..aa#   ...                              ...a##aaaa....                         ....##   ...                          .. .a##      .                             ##            ",
+"                                  PzupkgcTHMNNNNNNNNNNLHTbNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLHTcfiklnoqrtvxyzCP       Rz.urpmjhfcbB                                                                                                  TbdfiknUswyCP                                SSVSSSS                                                      ...a##   .. #                              .aa#aaaaaa.                             .a#    ..                           ...aa#    ...                             ##      #     ",
+"                                  NNNNNNNNNQFchdNNNNHho.CoNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNFglor.NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNQHFDAdgilnqtwyC     PCywsqnljihgfddcAbDB                                                             AdhknrvzR    C.tUnkifdbTGI                              VSVSSSSSS                                                       ..a##   . ####                           ..a##aaaa.. #                          ..a##  ...  #                          .aa##   ..  #                            ##     # ##  ",
+"                                  NNNNNNmaaaaaaUNNOiWWXofBNNNNNNNNNNNNNNNNNNMMNLIHNNIFBNNNNNNNNNNNdAEGIKNNNNNNNNNNNNNNNNNNNfRaxuvxNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLIGTbcfhkmprv.zP        PRCzz.xvusrqponlljihhfgghhhiijjjkklllmmnnnnoooppUUqqrrt.C    RzvrnkhdABHLNNNNNNNNNNNN                             SSVSSVSSSSSQ                                                     ..aa## .. ###                             ..a##aaa.a####                         ..a##   . ####                       ....a##   . ####                           ##    ###   ",
+"                                  NNNNNNUaaCwrmANNdaCiBHKMNNMFdttjFNNNYaUNNaaUNUaaNNUaaNNNNNNNNNNNaaaaaaaaNNNLcirhbONNNNNNEaaEJJJJNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNMQHFDcegiklmnpqrstvw.yzCRPWWWWWPPPRRCCzzzzyy.xxwvvvuXtttsssrplifcDGJNNNNNNNNNNNNNNNNNNNNNNN                            SVVSVVSVSSSE                                                       ....#######                               ..a###a.####                          ....### .####                           ...### .####                             #######    ",
+"                                  NNNNNNUaaGHIJKNKPZeAlngKMNJv.vRYYGNNaaUNNaaUNUaaNNUaaNNNNNNNNNNNaaPwz0aaNNKnPZxWyiKNNNNNlafeuPiHNNNGcEHLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNMLJIHGFFGGHHHIIJJQKLOMNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNdrxGNNNNNNNNNNN                           SVaaaSSVSS1Q1                                                          ...##                                   ....####                                ...####                                ...####                                  ##       ",
+"                                  NNNNNNUaaNNNNNNcaqntz22XINQocHTaahNNaaUNNaaUNUaaNNUaaijhbHNNNNNNaaUNNUaaNNjYafFja0ANNNNNzavaqa0CINNeaaaa2PjNNGAcABHONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNlaaJNNNNNNNNNNN                          NVaaaaaVSS1Q011                                                       XXX#33333                                  XX333333                               XX333333                               XX333333                               #3333      ",
+"                                  NNNNNNUaaJIHGJNkazycDnaagNNBeraaaUNNaaUNNaaUNUaaNNUaaCCZyrHNNNNNaaUNNUaaNNRavLNKzauNNNNNaaYFNDaaiNNeaaRZaaUNGtzRWZaagNNbqmieAFKNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNgaaMNNNNNNNNNNN                         NNNaaaaaSEQE11111                                                    XX  3##44#33                             XXX334##3#33                            XX334##3#33                          XXXX334##3#33                             334##3#33    ",
+"                                  NNNNNNUaajotycNUaaANNGaanNHsRCraaUNNaaUNNaaUNUaaNNUaafftaahNNNNNaaUNNUaaNNaaqNNNra0NNNNN0asNNNuazNNeaaNNaaUNkaaoikaapNNeaaaaaaUNNNDgokbKNIJNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNeaaNNNNNNNNNNNN                          NaaaaaaEEEQE1EE11                                  XXX333333XXXXX 3333  344433033         XXX33333333XXXXX 33003334#433033       XXX33333333XXXXXX33  3334#433033       XXX33333333XXXX  33003334#433033           333333      333   334433033   ",
+"                                  NNNNNNUaaaaaaeNpaaLNNOaaoNiaRbIaaUNNaaUNNaaUNUaaNNUaaNNGaanNNNNNaaUNNUaaNNyawNNNvaPNNNNNvarNNNqa2NNeaaNNaaUNhaaTNNaaUNNeaaptaaUNNgCPaazHNUa2NNhrnGNNJJKNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNeaaNNNNNNNNNNNN                           VSSaaaaEEEQQEQQ1                                XX33333333333333333333  333333333       XX3333333333333333333003333333333      XX3333333333333333333  3333333333      XX3333333333333333333003333333333        3333333333333333333  33333333555 ",
+"                                  NNNNNNUaavpjeJNjaaQNNJaaiNRavMHaaUNNaaUOLaarIraaNNUaaGFga2fNNNNNaaUNNUaaNNla2bNDWanNNNNNkaPMNNxaCNNhaZNNaaUNGtZsfAaaUNNeaaNNaaUNFZazlntLNUaaNFPawFNGjravgJNNNbfcBNNMONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNIBNNLvCrNeaaNNNNNNNNNNNN                           SSSaaaaEQEEEQEQ                                 XX333333333333333333333  33###334      XXX3333333333333333333300333##33333     XX33333333333333333333  333##33333    XXX3333333333333333333300333##33333       33333333333333333333  333##33555 ",
+"                                  NNNNNNUaaNNNNNNfaadOLgaaBNWaRhtaaUNNaaY2YaaaaaaaNNoYatuZPsHNNNNNaaUNNUaaNNG.azrxaRDNNNNNE2aeNb2akNHrauNNaaUNMgZaZWaaUNNmaCNNaaUNiaacKNJNNUaaNraCDNIXaYXYWrJNNUaaPLNIYZWcLxumNNOihDNNNMJQMNNNNNNNNNNNNNNNNNNNNNNNNNNNNMLLOMNNJGJKGghcLLYaWJNGaagNeaWNNNNNNNNNNNN                          EVSV##aaVVVEQEEQ  SS                            XX33333333333333333333333  #####34        333333333333333333333330####33334      333333333333333333333330####33334      333333333333333333333330####33334    33333333333333333333333   ###3#3555 ",
+"                                  NNNNNNUaaKJIHGNQzayjpRalNNhC0wmwaUNNaaaaaaaaaaaaNNhRaaxoeKNNNNNNZYUNNUaaNNOcvPaW.iLNNNNNNja2WWayGNpZajNNaaUNJ.azliaaUNNsanNNaaUNpaaLNNNNNUaac0WeNNfaaeKca2dNNUaYaENeaaaeMsa0INHaapNNNKsa2HNGywchrrINNjx.ByzzCRRPcNNKirYseQNNUaidtaZyjKlaabNdaaGNcavNNNNNNNNNNNN                  Q Q  6S6EEEE##aVSVVVVQdSSQSSS                             3333333333###333333333#3     ##       XX3333333333###333333333#3 ##   334    XX3333333333###333333333#3 ##   334   XXX3333333333###333333333#3 ##   334    3333333333###333333333#33  #   #3   ",
+"                                  NNNNNNUaagkpuzNNAPPaaCmHNNKgqjBAjbNNhggffeddccAANNIFBFHIKMNNNNNNIGHNNBfhNNNLclwnALNNNNNNNJkCaCrcONCWzBNNaaUNdaafLNaaUNJZadNNaaUNmaaJNNNNNUaaZaxHNNnaaKNL.aXNNrazahNlazaeNcaacNcaacNNNNFaalNnaRDjaaANLWavEaaaaaaaeNLx0YvY2sNNUaRYWyCaWADaakNmaxONBWlNNNNNNNNNNNN              E 6E6Q6S 6S77S7S##aVSSSSVSSSSQSSS                             #333333333###3333333##3##             XX#333333333###3333333##3#             XX#333333333###3333333##3#            XXX#333333333###3333333##3#             #333333333###3333333##3##3          ",
+"                                  NNNNNNUaaaaaaaNNOBjzugGNNNMNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNGdkgDLNMilTNNNaaUJvazJNNaaUFCaarjfaarNdaakQNLNNUaaraZpKNnaaMNNqa0NNyakatK2zralNIPanNkaZJNNNNMiaZcWaiOFZalNGaagJgfxaacAINfYacHiaYANUaajKLgaajKyazKCagNNIdDNNNNNNNNNNNN              EEE66SS6SQS677SSa##VSSSSSSVVV                               XX33333333333##3333333###3                33333333333##3333333###3               33333333333##3333333###3               33333333333##3333333###3             33333333333##3333333###3#3          ",
+"                                  NNNNNNUaa0R.snNNNLONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNBDFLdkcNNNZaUBaaaaaaaaaaLxaWrlkONUaaJga2cNhaaGNNwaRNNaaB2acaiUaUNNmaPQzamNNNNNNJ.azatINLuaCKdaZFNNNUaaNNNNxa.LNHaalNUaaJNNJaaoNgaaAaaGNNLdcONNNNNNNNNNN            667E666SS6SS6667666##VVSVSVVVSQ    ##                           #3333333333#3###33333##                 #3333333333#3###33333##                #3333333333#3###33333##                #3333333333#3###33333##              #3333333333#3###33333##             ",
+"                                  NNNNNNFTHMNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNKBaahlptyPaaNJj.aaRINUaaNKyayOFRanQcYakNNaaBlauaTUaUNNFaaeaaDNNNNNNNhaaacNNNeaaBmasONNNUaaNNNN2aqNNMaapNUaaNNNLaalNQ2axawMNNraWHNNNNNNNNNNN            676E766SQ6SS6667666##VVSSVVSSSSQ  # #                           ##33333333##3##3333333#               XX##33333333##3##3333333#              XX##33333333##3##3333333#              XX##33333333##3##3333333#              ##33333333##3##3333333#             ",
+"                                  NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNBaaNNNNNBaaNNQGAdbJNdsyMNdaaDNcR2aYaxGNJaaBcaaCMhaUNNOXazaCLNNNNNNKvaaalNNNJRajPadNNNNUaaNNNNzawNNIaajNUaaJMLcaadNNhaaaeNNNWazINNNNNNNNNNN            666E667SS6S 6667666##VVVSSSSSSSSQ   ##                         XX##333333##33####333333                XX##333333##33####333333              XXX##333333##33####333333               XX##333333##33####333333               ##333333##33####333333             ",
+"                                  NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNF.yNNNNNBYaNNNNNNNNNNNNNNNNNLNNGftodKMNFaaBJZ2iNeaCNNNcaaahNNNNNNMhaPjaZbNNNjaRaWINNNNUaaNNNNlaYANjaaBNUaambhzawKNNGaaPJNNNbxcNNNNNNNNNNNN            #76E766     6667666###VVVSSSSSSSQ    ##                        XXXXX33333#   XXX###3333                  XXX33333# XXXXX###3333                 XXX33333#  XXXX###3333               XXXXX33333#  XXXX###3333                  33333#      ###3333             ",
+"                                  NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNJceNNNNNHnUNNNNNNNNNNNNNNNNNNNNNNNNNNNNMHbJNbeHNAPZNNNLaaRHNNNNNMbaafLzawJNNGWaamNNNNNUaaNNNNJtaaaa2iNNUaaPZaPUBNNNHaakNNNNNNNNNNNNNNNNNNN            766E676     6667666 ##VVVVVSSSSSSQ   ##                          XX3333##     XXXX 333#                  XX3333##    XXXX  333#                 XX3333##     XXXX 333#                 XX3333##     XXXXa333#                 3333##          333#             ",
+"                                  NNNNNNNNNNNNNNNNNNNNNNNNNNNNNLHFFFFBBBTEDDDbbbbbAAAccccdddeeffggfddcAbDBFGHIJKLNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNLGmaaeNNNNNNLjvrLNAaajNNMraaGNNNNNpY2NNNNNLfpylENNNUaaGdgBKNNObvazJNNNNNNNNNNNNNNNNNNN                                ##aVVVVVVSSSSQ   ##                         XXX333#        XXX  333                 XXX333#        XXX  333                 XX333#        XXX  333                 XX333#         XXXa333                 333#             333             ",
+"                                  NNNNNNNNNNNNNNNNNOIGBbcfimUt.CWZ002222YYYYaaaaaaYYY2222000ZZZZWWZ02YaY20ZWPRCzz.xvusrqponlljihhfedcAbDEBFGHILNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNIPaWlMNNNNNNNNNNNNNNNNNKfaYhNNNNNNNNNNNNNNNNNNNNNNNUaaNNNNNNNIWa.HNNNNNNNNNNNNNNNNNNNN            #######################################                         XX333##        XXX  3333                XX333##         XX  3333               XX333##        XXXX 3333               XX333##          XXa3333               333##             3333            ",
+"                                  IGTbdfiknUsvyCP     CywsqomljhgffeeeddddddcccccAAAbbbbbbDDDEETBBBBBBBBTbAcdfhijlmnprstvw.yzCRP            PRCzy.wvtsqnligdADFHQNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNokBONNNNNNNNNNNNNNNNNNsa0oQNNNNNNNNNNNNNNNNNNNNNNNUaaNNNNNNNKulINNNNNNNNNNNNNNNNNNNNN            4444444444444444444444444444444444444##                         XX33##          XXX  333                XX33##          XX   333               XX33##          XXX  333               XX33##           XXXa333               33##               333            ",
+"                                   PCywsqomljhfdcbD                                                                                     DbAdeghiklnoqrsuvx.zzCR       PCzyxvtrqonlkihgedcbDBGHIQONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNkUcKNNNNNNNNNNNNNNNNNNNNNNNNkzyNNNNNNNNJONNNNNNNNNNNNMHTcgkpuz                 44aaaaaaaaaaaaaaaaaaa44VVVVVVQaaa##                        XXa33##          XXX  #33               XXX33##         XXX   #33               XX33##          XXX  #33               XX33##            XXa#33               33##               #33            ",
+"                                                                                                                                                                              EAdhjmpstv.yzRP        PRCz.wusrUnmljhdbGJNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNIFbdhlosxC    CxsUnkifdbT                  44aaaaaaaaaaaaaaaaaaa44QQQQQQ00aa##                        XXX 3#           XXX  #33               XXX 3#          XXX   #33              XXX 3#           XXX  #33              XXX 3#            XXXa#33                3#                #33            ",
+"                                                                                                                                                                                                              Dcfhknqsuw.zCR    PzyzzCCCRPP                      PCxspmkhfcbB                                 #  44aaaaaaaaaaaaaaaaaaa44aa000000a###                        XX              XXX  ##33               XX              XXX  ##33              XX               XXX ##33              XX               XXXX##33                                 ##33            ",
+"                                                                                                                                                                                                                                                                                                             #   44aaaaaaaaaaaaaaaaaaa44aaa000aa###                                         XXX    3                               XXXX    3                               XXXX   3                                XXXX  3                                    3             ",
+"                                                                                                                                                                                                                                                                                                              ####################################                                           XX                                      XX                                      XX                                      XX                                                     "
+};

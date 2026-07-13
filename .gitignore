@@ -1,3 +1,6 @@
+/export/
+/tools/
+
 # Build artifacts
 *.o
 *.a

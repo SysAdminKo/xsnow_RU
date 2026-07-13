@@ -54,13 +54,13 @@ static XPM_TYPE **BigSantaRudolf[] =
 static XPM_TYPE **BigSanta8[] =
 {BigSanta81,BigSanta82,BigSanta83,BigSanta84};
 
-#include "Pixmaps/BigSantaRudolf81.xpm"
-#include "Pixmaps/BigSantaRudolf82.xpm"
-#include "Pixmaps/BigSantaRudolf83.xpm"
-#include "Pixmaps/BigSantaRudolf84.xpm"
+#include "Pixmaps/BigSantaRudolf81RU.xpm"
+#include "Pixmaps/BigSantaRudolf82RU.xpm"
+#include "Pixmaps/BigSantaRudolf83RU.xpm"
+#include "Pixmaps/BigSantaRudolf84RU.xpm"
 
 static XPM_TYPE **BigSantaRudolf8[] =
-{BigSantaRudolf81,BigSantaRudolf82,BigSantaRudolf83,BigSantaRudolf84};
+{BigSantaRudolf81RU,BigSantaRudolf82RU,BigSantaRudolf83RU,BigSantaRudolf84RU};
 
 #include "Pixmaps/MediumSanta1.xpm"
 #include "Pixmaps/MediumSanta2.xpm"
@@ -130,6 +130,13 @@ XPM_TYPE ***Santas[MAXSANTA+1][2] =
 #include "Pixmaps/snowtree.xpm"
 #include "Pixmaps/polarbear.xpm"
 #include "Pixmaps/extratree.xpm"
+#include "Pixmaps/extratree1.xpm"
+#include "Pixmaps/extratree2.xpm"
+#include "Pixmaps/extratree3.xpm"
+#include "Pixmaps/extratree4.xpm"
+
+XPM_TYPE **extratree_frames[PIXINANIMATION] =
+{extratree1, extratree2, extratree3, extratree4};
 
 XPM_TYPE **xpmtrees[MAXTREETYPE+1] =
 {tannenbaum_xpm, tree_xpm, tree_1_100px, huis4_xpm, reindeer_xpm, eland_xpm, 

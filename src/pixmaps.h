@@ -26,6 +26,7 @@
 extern StarMap       starPix;
 extern XPM_TYPE    ***Santas[][2];
 extern XPM_TYPE    **xpmtrees[];
+extern XPM_TYPE    **extratree_frames[];
 extern XPM_TYPE    **xsnow_logo;
 extern XPM_TYPE    **birds_xpm[];
 extern XPM_TYPE    **snow_xpm[];

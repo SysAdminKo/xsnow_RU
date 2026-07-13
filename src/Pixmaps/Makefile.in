@@ -300,10 +300,10 @@ BigSantaRudolf1.xpm \
 BigSantaRudolf2.xpm \
 BigSantaRudolf3.xpm \
 BigSantaRudolf4.xpm \
-BigSantaRudolf81.xpm \
-BigSantaRudolf82.xpm \
-BigSantaRudolf83.xpm \
-BigSantaRudolf84.xpm \
+BigSantaRudolf81RU.xpm \
+BigSantaRudolf82RU.xpm \
+BigSantaRudolf83RU.xpm \
+BigSantaRudolf84RU.xpm \
 bird1.xpm \
 bird2.xpm \
 bird3.xpm \
@@ -330,6 +330,10 @@ birdl7.xpm \
 birdl8.xpm \
 eland.xpm \
 extratree.xpm \
+extratree1.xpm \
+extratree2.xpm \
+extratree3.xpm \
+extratree4.xpm \
 flake0.xpm \
 flake1.xpm \
 flake2.xpm \

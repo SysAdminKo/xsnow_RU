@@ -57,8 +57,13 @@ static void             InitTreePixmaps(void);
 static cairo_surface_t *tree_surface(int flip, const char **xpm, float scale);
 static void             create_tree_surfaces(void);
 static void             create_tree_dimensions(int tt);
+static void             destroy_tree_surfaces(Treeinfo *tree);
 static int              compartrees(const void *a, const void *b);
 static void             setScale(void);
+#ifdef USE_EXTRATREE
+static int              do_extratree_anim(void *);
+static int              ExtratreeFrame = 0;
+#endif
 
 static int         NtreeTypes = 0;
 static int         TreeRead = 0;
@@ -108,6 +113,9 @@ void scenery_init()
    global.TreeRegion = cairo_region_create();
    InitTreePixmaps();
    add_to_mainloop(PRIORITY_DEFAULT, time_initbaum, do_initbaum);
+#ifdef USE_EXTRATREE
+   add_to_mainloop(PRIORITY_DEFAULT, time_extratree_anim, do_extratree_anim);
+#endif
 }
 
 void setScale()
@@ -197,6 +205,49 @@ cairo_surface_t *tree_surface(int flip, const char **xpm, float scale)
    return surface;
 }
 
+void destroy_tree_surfaces(Treeinfo *tree)
+{
+   if (tree->anim_surfaces)
+   {
+      for (int k = 0; k < PIXINANIMATION; k++)
+      {
+	 if (tree->anim_surfaces[k])
+	    cairo_surface_destroy(tree->anim_surfaces[k]);
+      }
+      free(tree->anim_surfaces);
+      tree->anim_surfaces = NULL;
+      tree->surface = NULL;
+   }
+   else if (tree->surface)
+   {
+      cairo_surface_destroy(tree->surface);
+      tree->surface = NULL;
+   }
+}
+
+#ifdef USE_EXTRATREE
+int do_extratree_anim(void *d)
+{
+   (void)d;
+   if (Flags.Done)
+      return FALSE;
+   if (Flags.NoTrees || NTrees == 0)
+      return TRUE;
+
+   ExtratreeFrame++;
+   if (ExtratreeFrame >= PIXINANIMATION)
+      ExtratreeFrame = 0;
+
+   for (int i = 0; i < NTrees; i++)
+   {
+      Treeinfo *tree = Trees[i];
+      if (tree->type == MAXTREETYPE && tree->anim_surfaces)
+	 tree->surface = tree->anim_surfaces[ExtratreeFrame];
+   }
+   return TRUE;
+}
+#endif
+
 void create_tree_dimensions(int tt)
 {
    sscanf(xpmtrees[tt][0],"%d %d",&TreeWidth[tt],&TreeHeight[tt]);
@@ -229,7 +280,10 @@ int do_initbaum(void *d)
    int h,w;
 
    for (int i=0; i<NTrees; i++)
+   {
+      destroy_tree_surfaces(Trees[i]);
       free(Trees[i]);
+   }
    free(Trees);
    Trees = NULL;
 
@@ -324,9 +378,9 @@ int do_initbaum(void *d)
 
       int tt = TreeType[randint(NtreeTypes)];
 #ifdef USE_EXTRATREE
-      if (global.Language && !strcmp(global.Language,"ru") && drand48() < 0.3)
+      if (global.Language && !strcmp(global.Language,"uk") && drand48() < 0.8)
 	 tt = MAXTREETYPE;
-      if (drand48() < 0.02)
+      if (drand48() < 0.50)
 	 tt = MAXTREETYPE;
 #endif
       w = TreeWidth[tt];
@@ -366,6 +420,7 @@ int do_initbaum(void *d)
       tree->rev   = flop;
       tree->scale = myScale;
       tree->surface = NULL;
+      tree->anim_surfaces = NULL;
       P("tree: %d %d %d %d %d %p\n",tree->x, tree->y, tree->type, tree->rev, NTrees,(void *)tree);
 
       cairo_region_t *r;
@@ -404,10 +459,20 @@ void create_tree_surfaces()
    for (int i=0; i<NTrees; i++)
    {
       Treeinfo *tree = Trees[i];
-      if(tree->surface)
-	 cairo_surface_destroy(tree->surface);
+      destroy_tree_surfaces(tree);
       if(TreeRead)
 	 tree->surface = tree_surface(tree->rev, (const char **)TreeXpm,tree->scale);
+#ifdef USE_EXTRATREE
+      else if (tree->type == MAXTREETYPE)
+      {
+	 tree->anim_surfaces = (cairo_surface_t **)calloc(PIXINANIMATION, sizeof(cairo_surface_t *));
+	 assert(tree->anim_surfaces);
+	 for (int k = 0; k < PIXINANIMATION; k++)
+	    tree->anim_surfaces[k] = tree_surface(tree->rev,
+		  (const char **)extratree_frames[k], tree->scale);
+	 tree->surface = tree->anim_surfaces[ExtratreeFrame];
+      }
+#endif
       else
 	 tree->surface = tree_surface(tree->rev, (const char **)xpmtrees[tree->type],tree->scale);
    }
