@@ -1,0 +1,43 @@
+# Build artifacts
+*.o
+*.a
+*.lo
+*.la
+*.so
+*.dylib
+src/xsnow
+src/makeman
+src/*.6
+.deps/
+*.Po
+
+# Autotools / configure output
+Makefile
+!Makefile.am
+!Makefile.in
+config.h
+config.status
+config.log
+config.cache
+autom4te.cache/
+
+# Generated at build time
+src/changelog.inc
+src/tarfile.inc
+src/snow_includes.h
+src/ui_xml.h
+data/xsnow.desktop
+data/xsnow.appdata.xml
+po/Makefile
+po/POTFILES
+po/stamp-po
+po/*.gmo
+xsnow-*.tar.gz
+xsnow-*/
+
+# Editor / OS
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
