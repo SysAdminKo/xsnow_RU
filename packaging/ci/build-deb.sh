@@ -14,6 +14,10 @@ cd "$root"
 rm -rf debian
 cp -a packaging/debian debian
 
+# Scripts committed from Windows may lack +x; ensure they are executable.
+find . -type f \( -name '*.sh' -o -name 'bootstrap' -o -name 'getversion' \) -exec chmod +x {} +
+chmod +x debian/rules
+
 if [[ -f bootdate ]]; then
    export SOURCE_DATE_EPOCH
    SOURCE_DATE_EPOCH="$(head -n1 bootdate)"
